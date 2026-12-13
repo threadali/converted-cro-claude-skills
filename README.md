@@ -1,6 +1,6 @@
-# Converted · Claude CRO Skills
+# Converted · Claude CRO Skills and Agents
 
-Turn visitors into customers with Claude CRO skills for landing pages, A/B tests, trust signals, forms and checkout fixes.
+Turn visitors into customers with Claude CRO skills and agents for landing pages, A/B tests, trust signals, forms and checkout fixes.
 
 Work in progress. Not ready to install yet.
 
