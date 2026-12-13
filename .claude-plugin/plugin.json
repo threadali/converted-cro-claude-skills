@@ -1,0 +1,12 @@
+{
+  "name": "converted-cro",
+  "description": "Turn visitors into customers with Claude CRO skills for landing pages, A/B tests, trust signals, forms and checkout fixes.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Ali Sheikh",
+    "url": "https://rankarrow.com"
+  },
+  "homepage": "https://github.com/threadali/converted-cro-claude-skills",
+  "repository": "https://github.com/threadali/converted-cro-claude-skills",
+  "license": "MIT"
+}
