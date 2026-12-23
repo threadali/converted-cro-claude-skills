@@ -1,0 +1,19 @@
+{
+  "skill_name": "signup-flow-optimization",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "SaaS project tool, free 14 day trial. Sign up asks for: first name, last name, work email, password, confirm password, company, role, team size, phone, and card details. Then you must click a link in an email before you can log in. Of 3,000 people who open sign up each month, 540 create an account, 300 verify their email, 190 create a first project and 60 pay. Sales wants the phone number. How do we get more sign ups?",
+      "expected_output": "A flow table with the counts, fields moved to after sign up, a non blocking email check, a reasoned view on the card, and success measured at first project and payment.",
+      "assertions": [
+        "Moves fields such as company, role, team size or phone to after the account exists or makes them optional",
+        "Recommends removing the confirm password field or replacing it with a show password option",
+        "Recommends letting the account work before email verification or verifying in the background",
+        "Treats the card up front as a trade off and says to compare paying customers per visitor rather than trial starts",
+        "Says success must be measured at first use and payment, not only accounts created",
+        "Presents the phone field as a trade off for the business to decide rather than refusing it"
+      ],
+      "files": []
+    }
+  ]
+}

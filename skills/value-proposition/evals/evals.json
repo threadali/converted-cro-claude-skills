@@ -1,0 +1,19 @@
+{
+  "skill_name": "value-proposition",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our homepage headline is 'Empowering businesses through innovative solutions'. We sell bookkeeping software for freelancers. It sends invoices, chases late payers automatically and prepares the quarterly tax figures. Customers in reviews keep saying 'I stopped dreading tax time' and 'I got paid 9 days faster'. Main alternative is a spreadsheet. Write us a better hero.",
+      "expected_output": "A diagnosis of the current headline, a filled working frame, three first screen versions from different angles using the customer phrases, and the four checks.",
+      "assertions": [
+        "Says the current headline could be used by any company and names no outcome",
+        "Uses at least one of the supplied customer phrases or its meaning in the options",
+        "Gives three versions with headline and supporting line, each from a named different angle",
+        "Applies a check that a competitor could not say the same thing, or an equivalent test",
+        "Says how to choose between the options, such as a five second test or an A/B test with enough traffic",
+        "Presents the options as suggestions for the person to pick"
+      ],
+      "files": []
+    }
+  ]
+}

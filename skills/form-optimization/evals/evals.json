@@ -1,0 +1,19 @@
+{
+  "skill_name": "form-optimization",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our demo request form has 11 required fields: first name, last name, work email, phone, company, job title, company size, country, industry, budget, and 'how did you hear about us'. 2,000 people a month see it, 420 start it and 96 finish. Sales says half the leads are too small to be worth a call. Errors show as a red banner at the top after you press Submit, and the form clears. What do we change?",
+      "expected_output": "A field by field keep, optional, later or cut table, fixes for validation and errors, a note on the volume against quality trade off with a qualifying question kept, and tracking to add.",
+      "assertions": [
+        "Gives a decision for each field such as keep, make optional, ask later or cut, with a reason",
+        "Keeps or adds a qualifying field such as company size because sales reports poor lead quality, and names the trade off between volume and quality",
+        "Says errors should appear beside the field and that the form must not clear what was typed",
+        "Recommends validating when the visitor leaves a field rather than only after submit",
+        "Recommends tracking starts, errors by field and completions, or measuring down to qualified leads",
+        "Does not promise a completion rate"
+      ],
+      "files": []
+    }
+  ]
+}

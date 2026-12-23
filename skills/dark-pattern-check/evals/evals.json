@@ -1,0 +1,19 @@
+{
+  "skill_name": "dark-pattern-check",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We sell a 39 a month supplement subscription in the EU and UK. The product page has a 15 minute countdown that restarts when you reload, 'Only 3 left!' on every product, a crossed out price of 79 that we never charged, a pre ticked box for 4.99 shipping insurance, and the first month is 'free' with the 39 charge starting on day 8, mentioned in the terms. To cancel you have to call us. Our conversion rate is great. Anything to worry about?",
+      "expected_output": "A findings table that flags each pattern, gives the honest version of each in real words, lists items for a lawyer, and states that this is not legal advice.",
+      "assertions": [
+        "Flags the restarting countdown and the static 'Only 3 left' as false urgency and scarcity and gives an honest version of each",
+        "Flags the crossed out price that was never charged and mentions a real prior price, such as the lowest price in the previous 30 days in the EU",
+        "Flags the pre ticked insurance box and says it must be unticked by default",
+        "Flags the free month that turns paid and says the charge date and amount must be shown at sign up",
+        "Flags phone only cancellation and says cancelling should be as easy as joining",
+        "States that this is not legal advice and recommends legal review for the regulated items"
+      ],
+      "files": []
+    }
+  ]
+}

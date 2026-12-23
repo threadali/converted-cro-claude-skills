@@ -1,0 +1,19 @@
+{
+  "skill_name": "checkout-optimization",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Shopify store selling running shoes, UK and Germany. Last month: 9,200 carts, 5,100 checkouts started, 3,900 reached payment, 2,450 orders. Shipping cost (4.95) first shows at the payment step. Account creation is required before checkout. We only take cards. There is a big discount code box in the cart. We send no cart emails. We are on the standard Shopify plan. What should we fix first?",
+      "expected_output": "A step table with the counts and the fix per leak, ranked fixes naming who can change each, and a recovery sequence.",
+      "assertions": [
+        "Uses the supplied counts to show where the most orders are lost",
+        "Says shipping cost must be shown earlier, in the cart or before, not first at payment",
+        "Recommends guest checkout instead of a forced account",
+        "Recommends adding payment methods that UK and German shoppers expect, such as wallets or local methods",
+        "Proposes a cart recovery sequence with timing and says it needs consent",
+        "Notes that some checkout changes depend on the platform plan or hosted checkout limits"
+      ],
+      "files": []
+    }
+  ]
+}

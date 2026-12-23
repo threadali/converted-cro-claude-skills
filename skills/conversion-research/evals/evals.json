@@ -1,0 +1,19 @@
+{
+  "skill_name": "conversion-research",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our online course checkout loses people and I do not know why. Last 30 days: 18,000 visits to the sales page, 2,100 clicked Enrol, 1,300 reached the payment page, 310 paid. On phones the payment page to paid rate is 11 percent and on desktop it is 41 percent. We have session recordings and 480 reviews on a review site but no surveys. I have one week. What should I do before I change anything?",
+      "expected_output": "A research plan that starts from the funnel counts, picks out the phone gap at the payment step, and names watching recordings, a poll and review mining with sample sizes, ending in a problem list.",
+      "assertions": [
+        "Lays out the funnel steps with the loss at each step in number of people",
+        "Identifies the phone against desktop gap at the payment step as the main clue",
+        "Recommends watching a stated number of recordings of phone sessions that reached the payment page and left",
+        "Suggests at least one open, non leading question to ask visitors or buyers",
+        "Recommends mining the existing reviews for doubts and the words customers use",
+        "Ends with a ranked problem list or hypotheses and says what could not be learned yet"
+      ],
+      "files": []
+    }
+  ]
+}

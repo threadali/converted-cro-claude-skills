@@ -1,0 +1,19 @@
+{
+  "skill_name": "popup-optimization",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We run a skincare store. Right now a full screen popup with 10 percent off for email shows the moment anyone lands, on every page including checkout, every visit. The close X is light grey and the decline link says 'No, I prefer wrinkles'. 68 percent of visitors are on phones. It collects 900 emails a month. Is that good? How should we set it up?",
+      "expected_output": "A plan that keeps the offer but changes audience, trigger, pages, decline text and frequency, with a measurement plan using a held back group.",
+      "assertions": [
+        "Says the popup must not show on arrival and proposes a trigger such as scroll, time, pages viewed or exit intent",
+        "Says it must not show on checkout or payment pages",
+        "Replaces the shaming decline text with a plain 'No thanks' and asks for a clearly visible close control",
+        "Sets a frequency limit and excludes people who already subscribed or bought",
+        "Says 900 emails alone does not show success and recommends comparing against a group that does not see it, on sales or revenue per visitor",
+        "Mentions that large popups covering content on phones can hurt search or user experience"
+      ],
+      "files": []
+    }
+  ]
+}

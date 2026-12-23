@@ -1,0 +1,19 @@
+{
+  "skill_name": "trust-signals",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our new online mattress store gets visitors but nobody buys. The page says 'the best sleep of your life', 'trusted by thousands' and 'secure checkout'. We launched 3 months ago, have 46 orders, 9 reviews (seven 5 star, one 4 star, one 2 star about slow delivery), a 100 night trial and free returns. Should we just show the 5 star reviews and add some security badges?",
+      "expected_output": "A claim inventory, proof matched to each doubt with placement, a clear no to filtering reviews and unearned badges, and a plan to collect more proof.",
+      "assertions": [
+        "Lists the claims on the page and marks which are not backed",
+        "Says not to hide the low review and explains that showing all genuine reviews is required or more believable",
+        "Says to remove or reword 'trusted by thousands' because 46 orders does not support it",
+        "Recommends placing the 100 night trial and free returns beside the price or the button",
+        "Says security badges must be ones the store really holds and belong beside the payment fields",
+        "Gives a plan to collect more reviews or proof from real customers"
+      ],
+      "files": []
+    }
+  ]
+}

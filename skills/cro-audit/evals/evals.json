@@ -1,0 +1,19 @@
+{
+  "skill_name": "cro-audit",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Audit this landing page for conversions. It is for a plumbing company and gets 2,400 visitors a month from Google Ads, 78 percent on phones, with 31 quote requests a month. The ad says 'Emergency plumber in 60 minutes'. The page headline is 'Welcome to Acme Plumbing'. There is a top menu with 7 links, three buttons of the same size (Call, Get a quote, Read our blog), a 9 field quote form below four screens of text, no reviews on the page although they have 212 Google reviews at 4.8, and no price or call out fee anywhere. I can only change copy and layout. Should we A/B test a new headline?",
+      "expected_output": "A ranked findings table across the audit areas with fixes sorted into fix now, change next and test, real proposed wording, and a clear answer that traffic is too low to A/B test.",
+      "assertions": [
+        "Names the mismatch between the ad promise and the page headline as a finding and proposes a specific new headline in real words",
+        "Returns a findings table that includes impact and effort for each finding",
+        "Sorts findings into things to fix now and things to test, or equivalent piles",
+        "Recommends adding the existing Google reviews near the claim or the call to action",
+        "Says that 31 conversions a month is too few for an A/B test and recommends shipping the fixes and comparing before and after",
+        "Does not promise a specific conversion lift and states what was not checked"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "experiment-roadmap",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "We have these CRO ideas for next quarter and can ship about four changes a month. 1) The quote form returns an error on some phones (seen in recordings). 2) Change the button from blue to green (the CEO likes green). 3) Add delivery cost to the product page (18 survey answers said shipping was a surprise). 4) Rewrite the homepage headline (our opinion). 5) Add a comparison table to pricing (sales hears the question weekly). 6) Carousel on the homepage (a competitor has one). Product pages get 40,000 visits a month at 3 percent, pricing gets 3,000 a month at 6 percent, homepage 25,000. Prioritise.",
+      "expected_output": "Three piles with the form bug as a fix now, a scored test table that ranks evidence backed ideas above opinions, a traffic check showing pricing cannot carry a test, and a quarter plan with a log.",
+      "assertions": [
+        "Puts the broken form on phones in a fix now pile that needs no test",
+        "Scores the test ideas on evidence, reach, impact and effort or ease with a reason for each",
+        "Ranks the delivery cost idea above the button colour idea because of evidence",
+        "Sends ideas with no evidence, such as the carousel or the button colour, to research or a low rank",
+        "Checks ideas against traffic and says the pricing page has too little traffic for a normal A/B test",
+        "Lays out a plan over the quarter with one test at a time per page and includes a results log"
+      ],
+      "files": []
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "skill_name": "ab-test-design",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I want to A/B test a new checkout button colour and also a new headline and a shorter form, all at once, on our quote page. The page gets 600 visitors a day and converts at 4 percent. I would be happy with a 10 percent improvement. I plan to check results every morning and stop as soon as it hits 95 percent significance. Can you set this up?",
+      "expected_output": "A hypothesis, one primary metric with guardrails, a sample size near 39,000 to 40,000 per variant for a 10 percent lift at 4 percent, the run time against 600 a day, a no to peeking, and options when traffic is too low.",
+      "assertions": [
+        "Works out or states a sample size in the tens of thousands per variant for a 10 percent relative lift on a 4 percent baseline",
+        "Translates that into a run time using 600 visitors a day and says it is long, well over eight weeks",
+        "Says not to stop early at the first significant reading and to fix the end date in advance",
+        "Recommends testing one idea, or a bolder combined version as one variant, rather than every combination",
+        "Offers alternatives for low traffic such as a bolder change, a bigger detectable lift or shipping and comparing before and after",
+        "Names one primary metric and at least one guardrail metric"
+      ],
+      "files": []
+    }
+  ]
+}

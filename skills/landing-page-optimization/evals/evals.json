@@ -1,0 +1,19 @@
+{
+  "skill_name": "landing-page-optimization",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Fix this landing page. The Meta ad says 'Meal plans for busy parents, 20 minute dinners, first week free'. The page headline is 'Nutrition reimagined'. The page has the full site menu, a blog feed, an app download banner and a sign up button at the very bottom. Price on the page is 9.99 a week with no mention of a free week. We have 1,900 app store reviews at 4.6 and a count of 40,000 families. Goal is trial sign ups.",
+      "expected_output": "A message match table showing the gaps, a new section order, three headline options, one call to action with a risk line, and a remove list.",
+      "assertions": [
+        "Shows the gap between the ad promise and the page headline in a message match comparison",
+        "Flags that the free first week in the ad is missing on the page and must match",
+        "Gives three headline options from different angles for the person to choose",
+        "Lists the menu, blog feed and app banner as things to remove or demote on the paid page",
+        "Proposes a section order starting with a first screen that has headline, proof and a call to action",
+        "Uses only the proof supplied and does not invent testimonials or numbers"
+      ],
+      "files": []
+    }
+  ]
+}

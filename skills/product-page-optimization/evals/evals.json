@@ -1,0 +1,19 @@
+{
+  "skill_name": "product-page-optimization",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Product page for a 65 litre hiking backpack at 189.00. Phone visitors are 70 percent. Add to cart rate is 2.1 percent, store average is 5.4 percent. One photo on a white background. The description is a 300 word paragraph. Delivery and returns are on a separate policy page. 38 reviews at 4.4 sit at the bottom of the page. Top return reason is 'too big for my back length'. The size picker (S/M, M/L) has no guide.",
+      "expected_output": "The five shopper questions with what is unanswered, a parts table with fixes, and a ranked change list led by the size guide, delivery and returns beside the button, and more photos.",
+      "assertions": [
+        "Connects the return reason to a missing size or back length guide and recommends adding one",
+        "Recommends putting delivery cost, delivery date and returns beside the add to cart button",
+        "Recommends more photos including one showing scale or the pack in use",
+        "Recommends moving the review score near the title or the buy box",
+        "Recommends restructuring the description to lead with benefits followed by facts as a list or table",
+        "Returns a ranked change list with impact and effort and says what to measure"
+      ],
+      "files": []
+    }
+  ]
+}

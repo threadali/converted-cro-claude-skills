@@ -1,0 +1,19 @@
+{
+  "skill_name": "pricing-page-optimization",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Review our pricing page. Plans are Bronze 12, Silver 29, Gold 79 and Platinum 'Contact us'. Prices show as per month but are billed yearly and that is only in the terms. Each plan lists 34 features and the lists look almost the same. No plan is highlighted. 61 percent of customers are on Silver. Every plan button says 'Get started'. No FAQ. People ask sales whether they can cancel and what happens after the 14 day trial. Also, should Gold be 89?",
+      "expected_output": "A plan row review, a short comparison of what differs, an honest billed amount display, renamed plans as options, an FAQ, and a statement that the price level itself is out of scope.",
+      "assertions": [
+        "Says the yearly billing must be shown beside the monthly figure with the billed amount",
+        "Recommends marking Silver as the recommended plan with a true reason",
+        "Recommends plan names that say who each plan is for, offered as options",
+        "Recommends cutting the comparison to the few differences that drive the choice",
+        "Adds FAQ answers about cancelling and what happens after the trial, marking unknown facts for the business to confirm",
+        "Says that whether Gold should cost 89 is a pricing question outside this skill"
+      ],
+      "files": []
+    }
+  ]
+}
