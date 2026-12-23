@@ -2,6 +2,8 @@
 
 A team of Claude Code agents that work like a real CRO agency. You talk to the CRO lead. The lead plans the work, hands each part to the right specialist, checks what comes back and gives you one result. Nothing is launched, published or changed on your site without your approval.
 
+The team is new and the full hand off has not been tested end to end yet. If a hand off stalls, ask the specialist or the skill directly and open an issue.
+
 | Agent | Does | Skills it uses |
 |---|---|---|
 | `cro-lead` | Plans, hands off, checks and reports back | all, through the team |

@@ -118,6 +118,8 @@ Verdict                    B is ahead at 95% confidence. Ship only if the planne
 
 Talk to `cro-lead`. It plans the job and hands parts to the conversion researcher, landing page optimizer, form and checkout specialist, A/B test designer and results analyst, then checks their work and gives you one answer. More in [docs/agent-team.md](docs/agent-team.md).
 
+The agent team is new and the full hand off has not been tested end to end yet. If a hand off stalls, ask the specialist or the skill directly and open an issue.
+
 ## A worked example
 
 One request to the `cro-audit` skill about a made up plumbing landing page. It gets 2,400 visitors a month from Google Ads and 31 quote requests. The ad promises an emergency plumber in 60 minutes and the page opens with a welcome line. The owner asked whether to A/B test a new headline.
