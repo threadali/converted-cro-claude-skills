@@ -9,7 +9,7 @@ metadata:
 
 Ideas are cheap and traffic is not. A site can only run so many honest tests in a quarter, so the order matters more than the list. This skill scores each idea on what is known, checks it against the traffic available and returns a plan the team can follow week by week.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The goal for the period and the metric it is counted in.

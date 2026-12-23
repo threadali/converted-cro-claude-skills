@@ -9,7 +9,7 @@ metadata:
 
 Visitors arrive with doubts. Each doubt needs its own kind of proof, placed at the moment the doubt appears. This skill lists the claims a page makes, finds the ones nobody has backed up, and says what proof to add and where.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The page and the action it asks for.

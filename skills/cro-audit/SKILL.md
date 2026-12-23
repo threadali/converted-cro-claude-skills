@@ -9,7 +9,7 @@ metadata:
 
 Walk the path a visitor takes, find where and why they stop, and return a ranked list of fixes. The audit separates what is plainly broken from what needs a test, so the person can act on day one. Nothing is changed on the site. The person approves each fix.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in five lines)
 1. The page or the funnel steps, and the one action that counts as a conversion.

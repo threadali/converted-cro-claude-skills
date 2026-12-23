@@ -9,7 +9,7 @@ metadata:
 
 Most failed tests start from a guess. This skill replaces the guess with evidence. It uses numbers to find where people leave, then watching and asking to find why, and ends with a ranked problem list that feeds the test plan.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The conversion and the steps that lead to it.

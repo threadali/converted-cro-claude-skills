@@ -9,7 +9,7 @@ metadata:
 
 A landing page has one job. It takes a visitor who clicked a promise and gets them to one action. This skill checks the page against the promise, rebuilds the order of the sections around the questions in the visitor's head, and removes everything that leads elsewhere.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in five lines)
 1. The page and its single goal (lead, call, sign up, sale).

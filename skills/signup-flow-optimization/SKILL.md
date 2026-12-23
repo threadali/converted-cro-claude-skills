@@ -9,7 +9,7 @@ metadata:
 
 Sign up is the gap between "I want to try this" and using the product. Every field and screen in that gap loses people. This skill walks the flow, moves everything that can wait until after the account exists, and makes sure the people who get through are the ones who go on to use the product.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The product and the kind of sign up. Free account, free trial with or without a card, paid from the start, or a request for access.

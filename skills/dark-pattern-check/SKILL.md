@@ -9,7 +9,7 @@ metadata:
 
 Some changes raise conversions by tricking people. They bring refunds, complaints, lost trust and, in many countries, fines. This skill finds those patterns and gives an honest version of each, because the honest version nearly always keeps most of the gain and all of the customer.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 This is not legal advice. It names the kind of rule that applies and where to look. Laws differ by country and change often, so regulated patterns go to a lawyer before launch.
 

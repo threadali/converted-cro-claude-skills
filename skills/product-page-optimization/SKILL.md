@@ -9,7 +9,7 @@ metadata:
 
 A shopper on a product page cannot pick the item up. The page has to do that work with pictures, facts and other buyers' words, then make adding to the cart the easy next move. This skill checks each part of the page and returns the changes in order of value.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The product, its price and what kind of purchase it is (impulse, considered, repeat, gift).

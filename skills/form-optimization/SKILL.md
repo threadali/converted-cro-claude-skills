@@ -9,7 +9,7 @@ metadata:
 
 A form is the last few seconds before a lead exists. This skill goes through it field by field, removes the work that does not earn its place, fixes the moments where people get stuck, and keeps an eye on lead quality so that more forms does not mean worse leads.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The form, where it sits and what happens to a submission (who replies, how fast, through which tool).

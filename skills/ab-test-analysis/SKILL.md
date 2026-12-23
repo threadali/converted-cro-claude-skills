@@ -9,7 +9,7 @@ metadata:
 
 A test result is a range, not a single number, and it only counts if the test itself was sound. This skill checks the test first, reads the result second, and ends with a decision and a record the next person can learn from.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The hypothesis, the primary metric and the guardrails as written before launch. With no written plan, say that the reading is weaker for it.

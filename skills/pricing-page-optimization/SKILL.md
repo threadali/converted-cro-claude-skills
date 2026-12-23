@@ -9,7 +9,7 @@ metadata:
 
 People who open a pricing page are close to deciding. They leave when they cannot tell the plans apart, cannot find their own case, or fear a cost they cannot see. This skill fixes how the plans are presented. Setting the price itself is a different job and is out of scope.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The plans, prices, billing periods and what each includes.

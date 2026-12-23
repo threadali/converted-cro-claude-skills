@@ -9,7 +9,7 @@ metadata:
 
 A popup interrupts. It earns that interruption only when the offer is worth more to the visitor than what they were doing. This skill decides whether a popup is the right tool, then sets who sees it, when, what it says and how often, and measures the cost as well as the gain.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in four lines)
 1. The goal. Email sign ups, a first purchase, a saved cart, a booked call, an announcement.

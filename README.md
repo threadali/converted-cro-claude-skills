@@ -206,7 +206,7 @@ All sets install the same way and work together. The hub that lists them all is 
 
 ## Why I built this
 
-I run an SEO and marketing agency, and traffic that does not convert is the most expensive problem our clients have. These are the checks my team runs before we touch a page or call a test a winner. I wanted Claude to work the same way, with the same honesty about what the numbers can and cannot show.
+I run an SEO and marketing agency, and traffic that does not convert is the most expensive problem our clients have. This set holds the checks worth running before anyone touches a page or calls a test a winner. I wanted Claude to work that way, with honesty about what the numbers can and cannot show.
 
 ## Contributing
 

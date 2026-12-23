@@ -9,7 +9,7 @@ metadata:
 
 If a visitor cannot tell what is on offer and why it is the better choice, nothing further down the page matters. This skill turns what the business knows about its customers into a first screen that a stranger understands in five seconds.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in five lines)
 1. Who the customer is and the job they want done.

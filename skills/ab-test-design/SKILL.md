@@ -9,7 +9,7 @@ metadata:
 
 A test is only worth running if it can tell a real change from noise. That is decided before launch, by the hypothesis, the metric and the sample size. This skill writes the plan and says plainly when the traffic is too low to test at all.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in five lines)
 1. The change to test and the evidence that suggested it.

@@ -9,7 +9,7 @@ metadata:
 
 Someone with items in a cart has already decided to buy. Every loss after that point is caused by the checkout. This skill walks each step as a shopper, finds where people leave and returns the fixes in order of money recovered.
 
-**Source.** Built from the working method of Ali Sheikh ([rankarrow.com](https://rankarrow.com)) on client sites.
+**Source.** Written from established CRO practice. Made by Ali Sheikh ([rankarrow.com](https://rankarrow.com)).
 
 ## Before you start (restate in five lines)
 1. The store platform and whether the checkout is hosted by the platform or custom. This decides what can be changed.
