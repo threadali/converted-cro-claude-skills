@@ -35,7 +35,7 @@ Run the calculator from this skill's folder.
 python scripts/sample_size.py --baseline 0.03 --mde 0.20 --daily-visitors 1500
 ```
 
-`--baseline` is the current conversion rate as a fraction. `--mde` is the smallest relative lift worth detecting. `--daily-visitors` is everyone entering the test per day. Add `--variants 3` when two versions face one control.
+Use `python3` where `python` is not found. `--baseline` is the current conversion rate as a fraction. `--mde` is the smallest relative lift worth detecting. `--daily-visitors` is everyone entering the test per day. Add `--variants 3` when two versions face one control.
 
 Visitors needed in each variant at 95 percent confidence and 80 percent power.
 

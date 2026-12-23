@@ -33,7 +33,7 @@ Run it from this skill's folder.
 python scripts/ab_significance.py --visitors-a 10480 --conversions-a 314 --visitors-b 10391 --conversions-b 372
 ```
 
-It prints the rate for each version, the relative lift, the difference with a 95 percent interval, the p value and the sample ratio check. Add `--split 0.6` when the control was meant to get 60 percent of the traffic.
+Use `python3` where `python` is not found. It prints the rate for each version, the relative lift, the difference with a 95 percent interval, the p value and the sample ratio check. Add `--split 0.6` when the control was meant to get 60 percent of the traffic.
 
 ## Decision table
 | What you see | Decision |
