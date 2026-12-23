@@ -1,0 +1,26 @@
+{
+  "name": "converted-cro",
+  "owner": {
+    "name": "Ali Sheikh",
+    "url": "https://rankarrow.com"
+  },
+  "metadata": {
+    "description": "Claude CRO skills and agents by Rank Arrow"
+  },
+  "plugins": [
+    {
+      "name": "converted-cro",
+      "source": "./",
+      "description": "Claude CRO skills and agents that turn more visitors into customers. Conversion rate optimization audits, conversion research, landing page optimization, value propositions, trust signals, form, signup and checkout fixes, product and pricing pages, popups, A/B test design and analysis, and an experiment roadmap. Install once and ask Claude Code in plain words.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Ali Sheikh",
+        "url": "https://rankarrow.com"
+      },
+      "homepage": "https://github.com/threadali/converted-cro-claude-skills",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": ["cro", "conversion rate optimization", "claude skills", "cro audit", "conversion optimization", "landing page optimization", "ab testing", "split testing", "sample size calculator", "statistical significance", "form optimization", "checkout optimization", "cart abandonment", "product page", "pricing page", "signup flow", "popups", "social proof", "dark patterns", "cro agent"]
+    }
+  ]
+}
