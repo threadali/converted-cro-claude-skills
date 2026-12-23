@@ -6,8 +6,8 @@
     "name": "Ali Sheikh",
     "url": "https://rankarrow.com"
   },
-  "homepage": "https://github.com/threadali/converted-cro-claude-skills",
-  "repository": "https://github.com/threadali/converted-cro-claude-skills",
+  "homepage": "https://github.com/threadali/claude-cro",
+  "repository": "https://github.com/threadali/claude-cro",
   "license": "MIT",
   "keywords": ["cro", "conversion rate optimization", "claude skills", "cro audit", "conversion optimization", "landing page optimization", "ab testing", "split testing", "sample size calculator", "statistical significance", "form optimization", "checkout optimization", "cart abandonment", "product page", "pricing page", "signup flow", "popups", "social proof", "dark patterns", "cro agent"]
 }
