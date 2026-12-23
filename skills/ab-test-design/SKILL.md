@@ -1,6 +1,6 @@
 ---
 name: ab-test-design
-description: Design an A/B test that can give a trustworthy answer, with a written hypothesis, one primary metric, guardrail metrics, the sample size and run time worked out before launch, a brief for the variant and a launch checklist. Use when asked to plan, set up or run an A/B test, a split test or an experiment, write a test hypothesis, work out sample size or how long to run a test, decide whether there is enough traffic to test, choose between A/B and multivariate testing, or test a landing page, headline, button, price display or checkout change. Includes a sample size calculator script.
+description: Design an A/B test that can give a trustworthy answer, with a written hypothesis, one primary metric, guardrail metrics, the sample size and run time worked out before launch, a brief for the variant and a launch checklist. Use when asked to plan, set up or run an A/B test, a split test or an experiment, write a test hypothesis, work out sample size or how long to run a test, decide whether there is enough traffic to test, choose between A/B and multivariate testing, or test a landing page, headline, button, price display or checkout change. Use it before any test is launched, even when the plan looks simple, because it runs the sample size calculator script.
 metadata:
   version: 1.0.0
 ---

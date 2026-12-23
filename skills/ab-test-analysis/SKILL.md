@@ -1,6 +1,6 @@
 ---
 name: ab-test-analysis
-description: Read A/B test results and decide ship, drop or run again, with a sample ratio check, the lift with its confidence interval, statistical significance, guardrail metrics, cautions on segments and a plain write up of what was learned. Use when asked to analyse or interpret an A/B test or split test, whether a result is statistically significant, how to calculate significance or a p value, whether a test can be stopped early, what an inconclusive test means, why a winning test did not raise revenue, sample ratio mismatch, or how to write up an experiment. Includes a significance calculator script.
+description: Read A/B test results and decide ship, drop or run again, with a sample ratio check, the lift with its confidence interval, statistical significance, guardrail metrics, cautions on segments and a plain write up of what was learned. Use when asked to analyse or interpret an A/B test or split test, whether a result is statistically significant, how to calculate significance or a p value, whether a test can be stopped early, what an inconclusive test means, why a winning test did not raise revenue, sample ratio mismatch, or how to write up an experiment. Use it whenever test numbers are shared, even when the sums look easy to do by hand, because it runs the validity checks and the significance calculator script.
 metadata:
   version: 1.0.0
 ---
